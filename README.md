@@ -14,7 +14,19 @@ A vibe-coding hackathon starter. **Use the template, prompt Claude Code, push to
 
 ## Quick start
 
-Use Node 22 (`nvm use 22`), then:
+This repo requires Node 22. If you do not have Node installed, run:
+
+```bash
+./scripts/setup.sh
+```
+
+If you already have Node but want to ensure the right version is installed, you can also run:
+
+```bash
+npm run setup
+```
+
+Then install dependencies and start the app:
 
 ```bash
 npm install
@@ -49,15 +61,30 @@ A Claude Code hook (`.claude/settings.json`) blocks `git commit` until the stage
 Deployment is **zero-config** — Vercel builds Next.js natively, so there's no `Procfile`,
 `Dockerfile`, or any keys to store.
 
-**One-time:** at [vercel.com](https://vercel.com), **Sign in with GitHub → Add New → Project
-→ Import** your repo → **Deploy**. Vercel auto-detects Next.js; leave the defaults.
+**One-time:** you can do this entirely from the terminal with `npx vercel`, or use the web dashboard at [vercel.com](https://vercel.com). If you choose the dashboard, sign in with **GitHub** or **Google**, then **Add New → Project → Import** your repo → **Deploy**. Vercel auto-detects Next.js; leave the defaults.
 
 **After that:** every push to `main` redeploys automatically, and every pull request gets its
 own preview URL. App-specific env vars (if any) go in **Vercel → Project Settings →
 Environment Variables**. Full beginner walkthrough in [GETTING-STARTED.md](GETTING-STARTED.md).
 
 A CLI path also works if you'd rather deploy from Claude Code or the terminal:
-`npm i -g vercel`, then `vercel` to link and `vercel --prod` to ship.
+
+```bash
+npm install -g vercel
+vercel login
+vercel
+vercel --prod
+```
+
+If you prefer not to install the Vercel CLI globally, use the project scripts instead:
+
+```bash
+npm run vercel:login
+npm run vercel:link
+npm run vercel:deploy
+```
+
+The first `vercel` command links the project to your Vercel account and creates the deploy settings automatically.
 
 ## Project layout
 

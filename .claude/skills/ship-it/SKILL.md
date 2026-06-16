@@ -13,9 +13,9 @@ Commit the current work and push to `main` so Vercel auto-deploys it.
 2. **Review the diff.** Run `git status` and `git diff` so you know what is going out.
 3. **Commit.** Stage the relevant files (avoid `.env*`, secrets, and large binaries) and write a concise message describing the change. The pre-commit security review may run here — let it.
 4. **Push.** `git push origin main`.
-5. **Confirm the deploy started.** Tell the user the push succeeded and that Vercel is now redeploying. Point them to their Vercel dashboard (https://vercel.com/dashboard) for the live URL and build log.
+5. **Confirm the deploy started.** Inform the user the push succeeded and that Vercel is now redeploying. Point them to their Vercel dashboard (https://vercel.com/dashboard) for the live URL and build log.
 
 ## Notes
 - Deployment is on **Vercel** and triggers automatically on every push to `main` (and a preview URL for every PR). There is no GitHub Actions deploy workflow and no credentials to configure.
-- This requires a one-time import of the repo into Vercel (Sign in with GitHub → Import → Deploy). If the user hasn't done that yet, point them to GETTING-STARTED.md step 3 — the push still lands on GitHub, it just won't deploy until the repo is connected.
+- This requires the repo to be linked in Vercel. If it is not linked yet, run `npx vercel` from the project folder to create/link the project and deploy it without using the web UI. The push still lands on GitHub; it just won't deploy until the repo is connected.
 - To deploy without pushing (e.g. a quick preview from the terminal), `npx vercel` links the project and `npx vercel --prod` ships it.

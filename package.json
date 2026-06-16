@@ -3,10 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "setup": "./scripts/setup.sh",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "vercel:login": "npx vercel login",
+    "vercel:link": "npx vercel",
+    "vercel:deploy": "npx vercel --prod"
   },
   "engines": {
     "node": "22.x"

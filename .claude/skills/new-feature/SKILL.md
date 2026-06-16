@@ -20,7 +20,7 @@ Scaffold a new feature end to end in this Next.js App Router project.
 3. Extract any reusable piece into `src/components/`.
 4. If the feature needs server data or actions, add an API route at `src/app/api/<name>/route.ts` or a server action — keep it minimal.
 5. Run `npm run build` (or rely on the running dev server) to confirm it compiles and renders.
-6. Tell the user the new route path so they can open it.
+6. Inform the user of the new route path so they can open it.
 
 ## Notes
 - This is Next.js 16 / React 19. If an API surprises you, check `node_modules/next/dist/docs/` rather than assuming older behavior.

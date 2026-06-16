@@ -46,10 +46,10 @@ A `PreToolUse` hook (`.claude/settings.json` → `.claude/hooks/security-precomm
 
 ## Deploying
 Deployment is on **Vercel** (zero-config — no `Procfile`/`Dockerfile`/secrets). Each repo is
-imported once into Vercel (Sign in with GitHub → Import → Deploy); after that every push to
+imported once into Vercel (sign in with GitHub or Google → Import → Deploy); after that every push to
 `main` auto-deploys and every PR gets a preview URL. There is no GitHub Actions deploy
 workflow. App env vars live in Vercel → Project Settings → Environment Variables. A CLI path
-exists too: `npx vercel` to link, `npx vercel --prod` to ship from the terminal/Claude Code.
+exists too: `npx vercel` can create/link the project and `npx vercel --prod` ships it from the terminal/Claude Code.
 Participants: see `GETTING-STARTED.md`. Organizers: see `MAINTAINER-SETUP.md`.
 
 ## Gotcha

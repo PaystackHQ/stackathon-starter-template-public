@@ -28,8 +28,15 @@ To see your app while you build, run it locally (or use **GitHub Codespaces** �
 **Code → Codespaces → Create codespace** for a ready-to-go editor in your browser):
 
 ```bash
+npm run setup
 npm install
 npm run dev
+```
+
+If Node is already installed and you want to ensure the right version is active, use the same command:
+
+```bash
+npm run setup
 ```
 
 Then open <http://localhost:3000>. The main page you'll edit is
@@ -39,14 +46,38 @@ Then open <http://localhost:3000>. The main page you'll edit is
 
 Vercel gives your app a public URL for free and redeploys it on every push.
 
-1. Go to [vercel.com](https://vercel.com) and **Sign in with GitHub**.
-2. Click **Add New… → Project**, find your repo, and **Import** it (approve the Vercel
-   GitHub app on your repo if asked).
-3. Leave every setting on its default — Vercel detects Next.js automatically — and click
-   **Deploy**.
-4. After about a minute you'll get a live URL like `https://your-repo.vercel.app`. 🎉
+1. Preferred: deploy entirely from the terminal. Run:
+
+   ```bash
+   npm install -g vercel
+   vercel login
+   vercel
+   ```
+
+   The CLI can create or link the project for you and deploy it without needing the Vercel web UI.
+2. If you prefer the web dashboard, go to [vercel.com](https://vercel.com) and sign in with **GitHub** or **Google**, then **Add New… → Project → Import** your repo and click **Deploy**.
+3. After about a minute you'll get a live URL like `https://your-repo.vercel.app`. 🎉
 
 You only do this once. There are **no keys to copy** and nothing to configure.
+
+You can deploy entirely from the terminal with the Vercel CLI:
+
+```bash
+npm install -g vercel
+vercel login
+vercel
+vercel --prod
+```
+
+If you prefer not to install the CLI globally, use the built-in npm scripts:
+
+```bash
+npm run vercel:login
+npm run vercel:link
+npm run vercel:deploy
+```
+
+The initial `vercel` command will link this repo to your Vercel account and create the deploy settings automatically.
 
 ## 4. Go live (it's automatic from now on)
 

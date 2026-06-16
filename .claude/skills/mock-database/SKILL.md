@@ -6,10 +6,10 @@ description: Use when the user needs to store or persist data — phrased as "I 
 # Mock database (JSON file first)
 
 Hackathon teams need to store data *now*, not spend 30 minutes wiring a database. This skill
-sets up a JSON-file-backed store so they can build features immediately — but you must be
+sets up a JSON-file-backed store so they can build features immediately — but be
 **transparent** about the tradeoffs and point them at the real upgrade path.
 
-## Step 0 — Tell the user what you're doing (don't skip this)
+## Step 0 — Inform the user what you're doing (don't skip this)
 
 Before writing code, say something like:
 

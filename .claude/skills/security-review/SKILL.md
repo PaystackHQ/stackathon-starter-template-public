@@ -9,7 +9,7 @@ Review the **staged** changes for security problems before they are committed. T
 
 ## Steps
 
-1. **Get the staged diff.** Run `git diff --cached`. If nothing is staged, tell the user there is nothing to review and stop.
+1. **Get the staged diff.** Run `git diff --cached`. If nothing is staged, inform the user there is nothing to review and stop.
 2. **Review every change** against the checklist below. Read the actual code, not just the diff context — open files where the diff is ambiguous.
 3. **Report findings** grouped by severity (Critical / High / Medium / Low). For each: file:line, what's wrong, and the concrete fix.
 4. **Fix or escalate.**
